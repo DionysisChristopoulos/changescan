@@ -1,0 +1,613 @@
+{
+ "dataset": "fcearth",
+ "queries": [
+  {
+   "key": "vegetation_added",
+   "kind": "addition",
+   "text": "new vegetation appeared",
+   "states": [
+    null,
+    "vegetation"
+   ],
+   "groups": [
+    null,
+    "G_VEG"
+   ],
+   "paraphrases": [
+    "Vegetation appeared in part of the area",
+    "New plant cover is visible in the later image",
+    "The area gained vegetation",
+    "Previously unvegetated ground became vegetated"
+   ]
+  },
+  {
+   "key": "water_added",
+   "kind": "addition",
+   "text": "water appeared",
+   "states": [
+    null,
+    "water"
+   ],
+   "groups": [
+    null,
+    "G_WATER"
+   ],
+   "paraphrases": [
+    "A new water-covered area appeared",
+    "The area gained visible surface water",
+    "Land became covered by water",
+    "More surface water appeared in the later image"
+   ]
+  },
+  {
+   "key": "snow_added",
+   "kind": "addition",
+   "text": "snow appeared",
+   "states": [
+    null,
+    "snow"
+   ],
+   "groups": [
+    null,
+    "G_SNOW"
+   ],
+   "paraphrases": [
+    "New snow cover appeared",
+    "Snow became visible on the ground",
+    "The area gained snow-covered surface",
+    "Snow covered ground that was previously snow-free"
+   ]
+  },
+  {
+   "key": "road_added",
+   "kind": "addition",
+   "text": "new road added",
+   "states": [
+    null,
+    "road"
+   ],
+   "groups": [
+    null,
+    "G_ROAD"
+   ],
+   "paraphrases": [
+    "A road appeared in the later image",
+    "A new roadway was built",
+    "The area gained a road",
+    "Road infrastructure was added"
+   ]
+  },
+  {
+   "key": "building_added",
+   "kind": "addition",
+   "text": "new building added",
+   "states": [
+    null,
+    "building"
+   ],
+   "groups": [
+    null,
+    "G_BUILDING"
+   ],
+   "paraphrases": [
+    "A building appeared in the later image",
+    "A new building was constructed",
+    "The area gained a building",
+    "A new building footprint became visible"
+   ]
+  },
+  {
+   "key": "parking_lot_added",
+   "kind": "addition",
+   "text": "new parking lot added",
+   "states": [
+    null,
+    "parking lot"
+   ],
+   "groups": [
+    null,
+    "G_PARKING"
+   ],
+   "paraphrases": [
+    "A parking lot appeared",
+    "A new vehicle-parking area was built",
+    "The site gained a parking lot",
+    "A parking area became visible in the later image"
+   ]
+  },
+  {
+   "key": "construction_site_added",
+   "kind": "addition",
+   "text": "new construction site added",
+   "states": [
+    null,
+    "construction site"
+   ],
+   "groups": [
+    null,
+    "G_CONSTRUCTION_SITE"
+   ],
+   "paraphrases": [
+    "A construction site appeared",
+    "An area became a construction site",
+    "The site gained an active construction area",
+    "A newly established construction site is visible later"
+   ]
+  },
+  {
+   "key": "solar_farm_added",
+   "kind": "addition",
+   "text": "new solar farm added",
+   "states": [
+    null,
+    "solar farm"
+   ],
+   "groups": [
+    null,
+    "G_SOLAR_FARM"
+   ],
+   "paraphrases": [
+    "A solar farm appeared",
+    "A new solar-panel farm was built",
+    "The area gained a solar-energy installation",
+    "A solar array became visible in the later image"
+   ]
+  },
+  {
+   "key": "race_track_added",
+   "kind": "addition",
+   "text": "new race track added",
+   "states": [
+    null,
+    "race track"
+   ],
+   "groups": [
+    null,
+    "G_RACE_TRACK"
+   ],
+   "paraphrases": [
+    "A race track appeared",
+    "A new racing track was built",
+    "The area gained a race track",
+    "A newly constructed race track is visible later"
+   ]
+  },
+  {
+   "key": "sport_facility_added",
+   "kind": "addition",
+   "text": "new sport facility added",
+   "states": [
+    null,
+    "sport facility"
+   ],
+   "groups": [
+    null,
+    "G_SPORTS"
+   ],
+   "paraphrases": [
+    "A sports facility appeared",
+    "A new facility for sports was built",
+    "The area gained sports infrastructure",
+    "A sports facility became visible in the later image"
+   ]
+  },
+  {
+   "key": "swimming_pool_added",
+   "kind": "addition",
+   "text": "new swimming pool added",
+   "states": [
+    null,
+    "swimming pool"
+   ],
+   "groups": [
+    null,
+    "G_SWIMMING_POOL"
+   ],
+   "paraphrases": [
+    "A swimming pool appeared",
+    "A new pool for swimming was built",
+    "The area gained a swimming pool",
+    "A new swimming pool is visible later"
+   ]
+  },
+  {
+   "key": "toll_booth_added",
+   "kind": "addition",
+   "text": "new toll booth added",
+   "states": [
+    null,
+    "toll booth"
+   ],
+   "groups": [
+    null,
+    "G_TOLL_BOOTH"
+   ],
+   "paraphrases": [
+    "A toll booth appeared",
+    "A new road-toll booth was installed",
+    "The area gained a toll-collection booth",
+    "A tollbooth structure became visible later"
+   ]
+  },
+  {
+   "key": "wastewater_treatment_added",
+   "kind": "addition",
+   "text": "new wastewater treatment facility added",
+   "states": [
+    null,
+    "wastewater treatment"
+   ],
+   "groups": [
+    null,
+    "G_WASTEWATER_TREATMENT"
+   ],
+   "paraphrases": [
+    "A wastewater-treatment facility appeared",
+    "A new wastewater-treatment plant was built",
+    "The area gained wastewater-treatment infrastructure",
+    "A facility for treating wastewater became visible later"
+   ]
+  },
+  {
+   "key": "football_field_added",
+   "kind": "addition",
+   "text": "new football field added",
+   "states": [
+    null,
+    "football field"
+   ],
+   "groups": [
+    null,
+    "G_FOOTBALL_FIELD"
+   ],
+   "paraphrases": [
+    "A football field appeared",
+    "A new football playing field was created",
+    "The area gained a football field",
+    "A field for football became visible later"
+   ]
+  },
+  {
+   "key": "vegetation_reduced",
+   "kind": "reduction",
+   "text": "vegetation was reduced",
+   "states": [
+    "vegetation",
+    null
+   ],
+   "groups": [
+    "G_VEG",
+    null
+   ],
+   "paraphrases": [
+    "Vegetation cover decreased",
+    "Part of the existing vegetation disappeared",
+    "The area lost plant cover",
+    "Less land is covered by vegetation in the later image"
+   ]
+  },
+  {
+   "key": "forest_reduced",
+   "kind": "reduction",
+   "text": "forest area was reduced",
+   "states": [
+    "forest",
+    null
+   ],
+   "groups": [
+    "G_FOREST",
+    null
+   ],
+   "paraphrases": [
+    "Forest cover decreased",
+    "Part of the forest disappeared",
+    "The wooded area became smaller",
+    "The area lost some of its forest"
+   ]
+  },
+  {
+   "key": "water_reduced",
+   "kind": "reduction",
+   "text": "water was reduced (drained)",
+   "states": [
+    "water",
+    null
+   ],
+   "groups": [
+    "G_WATER",
+    null
+   ],
+   "paraphrases": [
+    "Surface water receded",
+    "The water-covered area became smaller",
+    "A body of water was partly drained",
+    "Less visible water remained in the later image"
+   ]
+  },
+  {
+   "key": "snow_reduced",
+   "kind": "reduction",
+   "text": "snow was reduced",
+   "states": [
+    "snow",
+    null
+   ],
+   "groups": [
+    "G_SNOW",
+    null
+   ],
+   "paraphrases": [
+    "Snow cover decreased",
+    "Part of the snow disappeared",
+    "The snow-covered area shrank",
+    "Less snow remained in the later image"
+   ]
+  },
+  {
+   "key": "cleared_land_reduced",
+   "kind": "reduction",
+   "text": "bare soil was reduced",
+   "states": [
+    "cleared land",
+    null
+   ],
+   "groups": [
+    "G_CLEARED_LAND",
+    null
+   ],
+   "paraphrases": [
+    "The area of bare soil decreased",
+    "Less bare ground was visible",
+    "The extent of exposed soil shrank",
+    "Bare-soil cover became less extensive"
+   ]
+  },
+  {
+   "key": "building_reduced",
+   "kind": "reduction",
+   "text": "building was reduced",
+   "states": [
+    "building",
+    null
+   ],
+   "groups": [
+    "G_BUILDING",
+    null
+   ],
+   "paraphrases": [
+    "A building disappeared or became smaller",
+    "The building footprint was reduced",
+    "Less building area was visible",
+    "A previously visible building was removed or reduced"
+   ]
+  },
+  {
+   "key": "parking_lot_reduced",
+   "kind": "reduction",
+   "text": "parking lot was reduced",
+   "states": [
+    "parking lot",
+    null
+   ],
+   "groups": [
+    "G_PARKING",
+    null
+   ],
+   "paraphrases": [
+    "The parking lot became smaller",
+    "Part of the parking area disappeared",
+    "The area used for parking was reduced",
+    "Less parking-lot surface remained"
+   ]
+  },
+  {
+   "key": "road_reduced",
+   "kind": "reduction",
+   "text": "road was reduced",
+   "states": [
+    "road",
+    null
+   ],
+   "groups": [
+    "G_ROAD",
+    null
+   ],
+   "paraphrases": [
+    "Part of a road disappeared",
+    "The road area became smaller",
+    "A roadway was removed or reduced",
+    "Less road surface remained"
+   ]
+  },
+  {
+   "key": "swimming_pool_reduced",
+   "kind": "reduction",
+   "text": "swimming pool was reduced",
+   "states": [
+    "swimming pool",
+    null
+   ],
+   "groups": [
+    "G_SWIMMING_POOL",
+    null
+   ],
+   "paraphrases": [
+    "A swimming pool disappeared or shrank",
+    "The swimming-pool area was reduced",
+    "Less swimming-pool surface was visible",
+    "A previously visible swimming pool was removed or reduced"
+   ]
+  },
+  {
+   "key": "baseball_field_reduced",
+   "kind": "reduction",
+   "text": "baseball field was reduced",
+   "states": [
+    "baseball field",
+    null
+   ],
+   "groups": [
+    "G_BASEBALL_FIELD",
+    null
+   ],
+   "paraphrases": [
+    "A baseball field disappeared or became smaller",
+    "The baseball-field area was reduced",
+    "Less baseball playing-field surface remained",
+    "A previously visible baseball field was removed or reduced"
+   ]
+  },
+  {
+   "key": "football_field_reduced",
+   "kind": "reduction",
+   "text": "football field was reduced",
+   "states": [
+    "football field",
+    null
+   ],
+   "groups": [
+    "G_FOOTBALL_FIELD",
+    null
+   ],
+   "paraphrases": [
+    "A football field disappeared or became smaller",
+    "The football-field area was reduced",
+    "Less football playing-field surface remained",
+    "A previously visible football field was removed or reduced"
+   ]
+  },
+  {
+   "key": "vegetation_to_cleared_land",
+   "kind": "transition",
+   "text": "transition from vegetation to cleared land",
+   "states": [
+    "vegetation",
+    "cleared land"
+   ],
+   "groups": [
+    "G_VEG",
+    "G_CLEARED_LAND"
+   ],
+   "paraphrases": [
+    "Vegetated land was cleared",
+    "Formerly vegetated ground became cleared land",
+    "Plant-covered terrain changed into cleared ground",
+    "Cleared land replaced an area of vegetation"
+   ]
+  },
+  {
+   "key": "construction_site_to_building",
+   "kind": "transition",
+   "text": "the area changed from construction site to building",
+   "states": [
+    "construction site",
+    "building"
+   ],
+   "groups": [
+    "G_CONSTRUCTION_SITE",
+    "G_BUILDING"
+   ],
+   "paraphrases": [
+    "A construction site became a building",
+    "The former construction area now contains a building",
+    "A building replaced the construction site",
+    "The area changed from an active construction site to a building"
+   ]
+  },
+  {
+   "key": "vegetation_to_construction_site",
+   "kind": "transition",
+   "text": "the area changed from vegetation to construction site",
+   "states": [
+    "vegetation",
+    "construction site"
+   ],
+   "groups": [
+    "G_VEG",
+    "G_CONSTRUCTION_SITE"
+   ],
+   "paraphrases": [
+    "Vegetated land became a construction site",
+    "A construction site replaced vegetation",
+    "Formerly plant-covered ground turned into an active construction site",
+    "The later image shows a construction site where vegetation had been"
+   ]
+  },
+  {
+   "key": "vegetation_to_building",
+   "kind": "transition",
+   "text": "transition from vegetation to building",
+   "states": [
+    "vegetation",
+    "building"
+   ],
+   "groups": [
+    "G_VEG",
+    "G_BUILDING"
+   ],
+   "paraphrases": [
+    "Vegetated land became a building",
+    "A building now occupies formerly vegetated ground",
+    "A building replaced vegetation",
+    "The later image shows a building where vegetation had been"
+   ]
+  },
+  {
+   "key": "vegetation_to_road",
+   "kind": "transition",
+   "text": "transition from vegetation to road",
+   "states": [
+    "vegetation",
+    "road"
+   ],
+   "groups": [
+    "G_VEG",
+    "G_ROAD"
+   ],
+   "paraphrases": [
+    "Vegetated land became a road",
+    "A road now occupies formerly vegetated ground",
+    "Road surface replaced plant cover",
+    "The later image shows a road where vegetation had been"
+   ]
+  },
+  {
+   "key": "brown_court_to_blue_court",
+   "kind": "transition",
+   "text": "transition from brown to blue court",
+   "states": [
+    "brown court",
+    "blue court"
+   ],
+   "groups": [
+    "G_BROWN_COURT",
+    "G_BLUE_COURT"
+   ],
+   "paraphrases": [
+    "A brown court surface turned blue",
+    "The court changed color from brown to blue",
+    "A blue court replaced the earlier brown court",
+    "The court was brown before and blue afterward"
+   ]
+  },
+  {
+   "key": "parking_lot_to_solar_farm",
+   "kind": "transition",
+   "text": "the area changed from parking lot to solar farm",
+   "states": [
+    "parking lot",
+    "solar farm"
+   ],
+   "groups": [
+    "G_PARKING",
+    "G_SOLAR_FARM"
+   ],
+   "paraphrases": [
+    "A parking lot became a solar farm",
+    "Solar panels replaced the former parking lot",
+    "A solar farm now occupies land used as a parking lot",
+    "The later image shows a solar installation where the parking lot had been"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "dataset": "fcprague",
+ "groups": {
+  "G_BLUE_COURT": [
+   "blue court",
+   "blue tennis court"
+  ],
+  "G_BRIDGE": [
+   "bridge",
+   "railway bridge"
+  ],
+  "G_BROWN_COURT": [
+   "brown court"
+  ],
+  "G_BUILDING": [
+   "building",
+   "campus",
+   "detached house",
+   "estate",
+   "flat rooftop",
+   "garden cabins",
+   "industrial area",
+   "modular structure",
+   "parking garage",
+   "property",
+   "residential neighborhood",
+   "roof",
+   "rooftop solar",
+   "rooftop structure",
+   "rooftop with installations",
+   "settlement",
+   "stadium",
+   "urban area"
+  ],
+  "G_CLEARED_LAND": [
+   "bare soil",
+   "burned",
+   "cleared land",
+   "construction site",
+   "deforested land",
+   "field border",
+   "island",
+   "removed bridge span",
+   "rubble"
+  ],
+  "G_CONSTRUCTION_SITE": [
+   "cleared land",
+   "construction site",
+   "rubble"
+  ],
+  "G_FOOTBALL_FIELD": [
+   "football field"
+  ],
+  "G_FOOTPATH": [
+   "footpath",
+   "pavement"
+  ],
+  "G_FOREST": [
+   "forest"
+  ],
+  "G_INDUSTRIAL": [
+   "industrial area"
+  ],
+  "G_PARK": [
+   "garden",
+   "landscaped grounds",
+   "park"
+  ],
+  "G_PARKING": [
+   "asphalt parking lot",
+   "parking garage",
+   "parking lot"
+  ],
+  "G_PIER": [
+   "pier",
+   "pontoon docks"
+  ],
+  "G_PLAYGROUND": [
+   "playground"
+  ],
+  "G_RAILWAY": [
+   "railway",
+   "railway bridge",
+   "tram loop",
+   "tram track"
+  ],
+  "G_ROAD": [
+   "dirt road",
+   "footpath",
+   "hairpin turn",
+   "highway",
+   "road",
+   "road island",
+   "roundabout"
+  ],
+  "G_ROOFTOP_SOLAR": [
+   "rooftop solar"
+  ],
+  "G_SOLAR_FARM": [
+   "rooftop solar",
+   "solar farm"
+  ],
+  "G_SPORTS": [
+   "baseball field",
+   "basketball court",
+   "blue court",
+   "blue tennis court",
+   "brown court",
+   "football field",
+   "golf course",
+   "grandstand",
+   "green tennis court",
+   "indoor court",
+   "playground",
+   "red tennis court",
+   "running track",
+   "sports field",
+   "stadium",
+   "training area"
+  ],
+  "G_SWIMMING_POOL": [
+   "swimming pool"
+  ],
+  "G_VEG": [
+   "circular crop field",
+   "crop field",
+   "dry field",
+   "field",
+   "forest",
+   "garden",
+   "golf course",
+   "landscaped grounds",
+   "park",
+   "vegetation"
+  ],
+  "G_WATER": [
+   "aquaculture",
+   "clear water",
+   "detention pond",
+   "lake",
+   "pond",
+   "retention basin",
+   "river",
+   "river dam",
+   "stream",
+   "swimming pool",
+   "water"
+  ]
+ }
+}

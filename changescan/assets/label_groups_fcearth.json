@@ -1,0 +1,98 @@
+{
+ "dataset": "fcearth",
+ "groups": {
+  "G_BASEBALL_FIELD": [
+   "baseball field"
+  ],
+  "G_BLUE_COURT": [
+   "blue court",
+   "blue tennis court"
+  ],
+  "G_BROWN_COURT": [
+   "brown court"
+  ],
+  "G_BUILDING": [
+   "building",
+   "industrial area",
+   "residential neighborhood",
+   "settlement",
+   "urban area"
+  ],
+  "G_CLEARED_LAND": [
+   "bare soil",
+   "burned",
+   "cleared land",
+   "construction site",
+   "deforested land",
+   "rubble"
+  ],
+  "G_CONSTRUCTION_SITE": [
+   "cleared land",
+   "construction site",
+   "rubble"
+  ],
+  "G_FOOTBALL_FIELD": [
+   "football field"
+  ],
+  "G_FOREST": [
+   "forest"
+  ],
+  "G_PARKING": [
+   "asphalt parking lot",
+   "parking lot"
+  ],
+  "G_RACE_TRACK": [
+   "race track"
+  ],
+  "G_ROAD": [
+   "dirt road",
+   "highway",
+   "road",
+   "roundabout"
+  ],
+  "G_SNOW": [
+   "snow"
+  ],
+  "G_SOLAR_FARM": [
+   "solar farm"
+  ],
+  "G_SPORTS": [
+   "baseball field",
+   "basketball court",
+   "blue court",
+   "blue tennis court",
+   "brown court",
+   "football field",
+   "green tennis court",
+   "red tennis court",
+   "stadium",
+   "tennis court"
+  ],
+  "G_SWIMMING_POOL": [
+   "swimming pool"
+  ],
+  "G_TOLL_BOOTH": [
+   "toll booth"
+  ],
+  "G_VEG": [
+   "circular crop field",
+   "crop field",
+   "field",
+   "forest",
+   "park",
+   "vegetation"
+  ],
+  "G_WASTEWATER_TREATMENT": [
+   "wastewater treatment facility"
+  ],
+  "G_WATER": [
+   "aquaculture",
+   "clear water",
+   "lake",
+   "pond",
+   "river",
+   "swimming pool",
+   "water"
+  ]
+ }
+}

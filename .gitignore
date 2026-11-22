@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.DS_Store
+.venv/
+venv/
+# local data, indexes and runs (see README: Download)
+data/fcearth/
+data/fcprague/
+indexes/
+runs/
+checkpoints/

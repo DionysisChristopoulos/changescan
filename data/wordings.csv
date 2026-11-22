@@ -1,0 +1,244 @@
+state,level,k,text
+vegetation,synonym,1,plant cover
+vegetation,synonym,2,greenery
+vegetation,synonym,3,vegetated land
+vegetation,phrase,1,area covered with vegetation
+vegetation,phrase,2,ground covered by vegetation
+vegetation,phrase,3,patch of land with vegetation
+vegetation,description,1,"ground covered with vegetation such as grass, shrubs and trees, seen from above as green, textured patches of plant cover"
+vegetation,description,2,"area of land where vegetation grows, with grass, bushes or trees giving the ground a green, uneven texture"
+vegetation,description,3,"open land covered by natural vegetation, forming green patches of grass, shrubs and trees with irregular shapes and soft texture"
+water,synonym,1,surface water
+water,synonym,2,body of water
+water,synonym,3,open water
+water,phrase,1,area covered by water
+water,phrase,2,ground covered with standing water
+water,phrase,3,land area covered by water
+water,description,1,"area covered by water, such as a lake, river, pond or flooded ground, seen from above as a smooth dark or bluish surface"
+water,description,2,"expanse of open water whose smooth, uniform surface looks dark blue, green or brown from above, with clear shorelines around it"
+water,description,3,"land surface submerged under water, appearing as a flat, featureless dark area with sharp edges where it meets the surrounding ground"
+snow,synonym,1,snow cover
+snow,synonym,2,fallen snow
+snow,synonym,3,snowpack
+snow,phrase,1,ground covered with snow
+snow,phrase,2,layer of snow on the ground
+snow,phrase,3,landscape blanketed in snow
+snow,description,1,"ground blanketed by a layer of white snow that covers the soil, grass and pavements, leaving a bright, smooth, low-texture surface"
+snow,description,2,"landscape under snow, where fields, roofs and roads look bright white and their usual colours and textures are hidden"
+snow,description,3,"white layer of fallen snow lying on the ground and on roofs, making the whole scene bright, pale and uniform from above"
+road,synonym,1,roadway
+road,synonym,2,carriageway
+road,synonym,3,thoroughfare
+road,phrase,1,road for cars and trucks
+road,phrase,2,paved or unpaved road
+road,phrase,3,stretch of road across the land
+road,description,1,"long, narrow road for vehicles, seen from above as a grey or brown strip with a uniform surface running across the landscape"
+road,description,2,"road on which cars and trucks travel, a continuous band of asphalt, concrete or dirt connecting places across the land"
+road,description,3,"stretch of road, a smooth linear strip for vehicle traffic that curves or runs straight between fields, buildings and other roads"
+building,synonym,1,edifice
+building,synonym,2,built structure
+building,synonym,3,roofed structure
+building,phrase,1,building with a flat or pitched roof
+building,phrase,2,building seen from above
+building,phrase,3,building and its rooftop
+building,description,1,"building, a man-made roofed structure, seen from above as a solid shape with straight edges and a flat or pitched rooftop"
+building,description,2,"building whose roof forms a compact geometric shape from above, with clean straight edges and a shadow cast on the ground beside it"
+building,description,3,"building of any size or use, a roofed structure standing on its own plot, its roof visible as a block-like shape"
+parking lot,synonym,1,car park
+parking lot,synonym,2,parking area
+parking lot,synonym,3,vehicle parking
+parking lot,phrase,1,parking lot for cars
+parking lot,phrase,2,paved parking lot with spaces
+parking lot,phrase,3,open parking lot for vehicles
+parking lot,description,1,"parking lot, a flat paved area divided by painted lines into rows of parking spaces where cars and other vehicles stand"
+parking lot,description,2,"parking lot seen from above as a grey asphalt surface with regular rows of marked spaces, often filled with parked cars"
+parking lot,description,3,"open parking lot where vehicles are left standing in neat rows, a large flat paved surface with driving lanes and painted markings"
+construction site,synonym,1,site under construction
+construction site,synonym,2,works site
+construction site,synonym,3,construction zone
+construction site,phrase,1,construction site where work is underway
+construction site,phrase,2,area of an active construction site
+construction site,phrase,3,construction site with disturbed ground
+construction site,description,1,"construction site, an area of disturbed bare ground with excavations, piles of material, vehicles and machinery where building work is in progress"
+construction site,description,2,"construction site seen from above as churned earth, foundations, cranes or temporary structures, and stacked materials inside a work area"
+construction site,description,3,"active construction site where the ground has been dug up and levelled, with machinery, materials and unfinished foundations or structures"
+solar farm,synonym,1,solar park
+solar farm,synonym,2,photovoltaic farm
+solar farm,synonym,3,photovoltaic plant
+solar farm,phrase,1,ground-mounted solar farm with panels
+solar farm,phrase,2,solar farm with rows of panels
+solar farm,phrase,3,large solar farm on open land
+solar farm,description,1,"solar farm, a large area of land covered by ground-mounted photovoltaic panels arranged in long, parallel dark rows"
+solar farm,description,2,solar farm seen from above as many rows of dark blue or black solar panels spread evenly across open ground
+solar farm,description,3,"solar farm where thousands of photovoltaic panels stand in regular parallel rows on the ground, forming a large dark striped pattern"
+race track,synonym,1,racetrack
+race track,synonym,2,racing circuit
+race track,synonym,3,racing course
+race track,phrase,1,race track built for racing
+race track,phrase,2,oval race track with curves
+race track,phrase,3,closed loop of race track
+race track,description,1,"race track, a long closed loop with a smooth surface and curved bends, often oval, built for racing, sometimes with spectator stands"
+race track,description,2,"race track seen from above as a wide looping band of asphalt, dirt or turf forming a closed circuit with rounded curves"
+race track,description,3,"race track where vehicles or animals race, a continuous closed course of uniform surface with long straights and rounded turns"
+sport facility,synonym,1,sports facility
+sport facility,synonym,2,athletic facility
+sport facility,synonym,3,sports venue
+sport facility,phrase,1,sport facility for playing sports
+sport facility,phrase,2,sport facility with fields or courts
+sport facility,phrase,3,sport facility used for athletic activities
+sport facility,description,1,"sport facility built for sports and athletic activities, with playing fields, courts, tracks or a stadium and marked surfaces"
+sport facility,description,2,"sport facility seen from above as marked playing surfaces such as fields, courts or tracks, with nearby buildings, stands or parking"
+sport facility,description,3,"sport facility where people play and train, an area of sports grounds with painted lines, nets, goals or seating around them"
+swimming pool,synonym,1,pool
+swimming pool,synonym,2,bathing pool
+swimming pool,synonym,3,pool for swimming
+swimming pool,phrase,1,swimming pool filled with water
+swimming pool,phrase,2,backyard or public swimming pool
+swimming pool,phrase,3,swimming pool with blue water
+swimming pool,description,1,"swimming pool, a man-made rectangular or curved basin of clear blue water built for swimming, next to a house or in a recreation area"
+swimming pool,description,2,"swimming pool seen from above as a small bright blue shape with sharp edges, surrounded by paving, grass or a deck"
+swimming pool,description,3,"swimming pool filled with clean turquoise water, an artificial basin with straight or rounded walls, often beside houses, hotels or parks"
+toll booth,synonym,1,toll plaza
+toll booth,synonym,2,tollgate
+toll booth,synonym,3,toll station
+toll booth,phrase,1,toll booth on a highway
+toll booth,phrase,2,toll booth with lanes for cars
+toll booth,phrase,3,highway toll booth and gates
+toll booth,description,1,"toll booth, a row of small booths and canopies spanning a widened section of highway where vehicles stop to pay a toll"
+toll booth,description,2,"toll booth seen from above as a broad band of parallel lanes crossing a road under a roof, with small cabins between lanes"
+toll booth,description,3,"toll booth on a highway, where the road widens into many lanes separated by islands with cabins for collecting payment from drivers"
+wastewater treatment,synonym,1,sewage treatment plant
+wastewater treatment,synonym,2,sewage works
+wastewater treatment,synonym,3,sewage plant
+wastewater treatment,phrase,1,wastewater treatment plant with tanks
+wastewater treatment,phrase,2,wastewater treatment facility with basins
+wastewater treatment,phrase,3,facility for wastewater treatment
+wastewater treatment,description,1,wastewater treatment plant with round and rectangular open tanks and basins where sewage and used water are cleaned before release
+wastewater treatment,description,2,"wastewater treatment facility seen from above as clusters of circular clarifiers and rectangular basins filled with water, linked by pipes and paths"
+wastewater treatment,description,3,"wastewater treatment works where sewage is purified, an industrial site of settling tanks, aeration basins and small buildings beside a river"
+football field,synonym,1,soccer field
+football field,synonym,2,football pitch
+football field,synonym,3,soccer pitch
+football field,phrase,1,football field with goals
+football field,phrase,2,rectangular football field with lines
+football field,phrase,3,football field for playing matches
+football field,description,1,"football field, a large rectangular field of grass or artificial turf with white lines, a centre circle and a goal at each end"
+football field,description,2,"football field seen from above as a green rectangle marked with white boundary lines, penalty areas and goals at both ends"
+football field,description,3,"football field where soccer is played, a flat rectangular pitch with painted lines and goalposts, often surrounded by a track or stands"
+forest,synonym,1,woodland
+forest,synonym,2,dense tree cover
+forest,synonym,3,tree-covered land
+forest,phrase,1,forest with dense trees
+forest,phrase,2,dense forest of trees
+forest,phrase,3,area covered by forest
+forest,description,1,"forest, a large area of land densely covered with trees whose crowns form a continuous green canopy with a rough texture"
+forest,description,2,"forest seen from above as a dense, uneven carpet of tree crowns in dark green, interrupted only by small gaps or paths"
+forest,description,3,"forest where many trees grow close together, covering the ground completely with a textured canopy of leaves and branches"
+cleared land,synonym,1,bare soil
+cleared land,synonym,2,bare ground
+cleared land,synonym,3,exposed earth
+cleared land,phrase,1,cleared land with bare soil
+cleared land,phrase,2,patch of cleared land
+cleared land,phrase,3,cleared land without plants
+cleared land,description,1,"cleared land, an open area of exposed bare soil stripped of vegetation, with a flat brown or grey surface and no structures"
+cleared land,description,2,"cleared land seen from above as uniform brown or tan earth with no plants, trees or buildings on it"
+cleared land,description,3,"cleared land where the vegetation has been removed, leaving bare earth with a smooth, mostly featureless surface of exposed soil"
+baseball field,synonym,1,baseball diamond
+baseball field,synonym,2,baseball playing field
+baseball field,synonym,3,baseball ground
+baseball field,phrase,1,baseball field with a diamond
+baseball field,phrase,2,baseball field with bases
+baseball field,phrase,3,baseball field for games
+baseball field,description,1,"baseball field, a fan-shaped grass field with a diamond-shaped infield of brown dirt, bases at its corners and a pitcher's mound"
+baseball field,description,2,baseball field seen from above as a quarter-circle of green grass with a brown dirt diamond near one corner
+baseball field,description,3,"baseball field where baseball is played, with a dirt infield, three bases and home plate, an outfield of grass and a backstop fence"
+brown court,synonym,1,brown sports court
+brown court,synonym,2,brown playing court
+brown court,synonym,3,brown-surfaced court
+brown court,phrase,1,brown court for playing sports
+brown court,phrase,2,flat brown court with lines
+brown court,phrase,3,brown court with a level surface
+brown court,description,1,"brown court, a flat rectangular sports court with a brown or reddish-brown playing surface marked by white boundary lines"
+brown court,description,2,"brown court seen from above as a small brown rectangle with straight white lines, set among other courts, paths or grass"
+brown court,description,3,"brown court used for playing games, a level surface coloured brown and marked with straight painted lines"
+blue court,synonym,1,blue sports court
+blue court,synonym,2,blue playing court
+blue court,synonym,3,blue-surfaced court
+blue court,phrase,1,blue court for playing sports
+blue court,phrase,2,flat blue court with lines
+blue court,phrase,3,blue court with a level surface
+blue court,description,1,"blue court, a flat rectangular sports court with a blue playing surface marked by white boundary lines"
+blue court,description,2,"blue court seen from above as a small blue rectangle with straight white lines, set among other courts, paths or grass"
+blue court,description,3,"blue court used for playing games, a level hard surface coloured blue and marked with straight painted lines"
+park,synonym,1,public park
+park,synonym,2,parkland
+park,synonym,3,public garden
+park,phrase,1,park with lawns and trees
+park,phrase,2,public park with paths
+park,phrase,3,landscaped park and green area
+park,description,1,"park, a landscaped public green area with lawns, scattered trees, flower beds and footpaths, used by people for recreation"
+park,description,2,"park seen from above as a patchwork of lawns, tree crowns and winding paths, often with benches, ponds or playgrounds"
+park,description,3,"park where people walk and relax, an open green space of grass and trees crossed by footpaths and small squares"
+footpath,synonym,1,walkway
+footpath,synonym,2,pedestrian path
+footpath,synonym,3,sidewalk
+footpath,phrase,1,footpath for people walking
+footpath,phrase,2,paved footpath or pavement
+footpath,phrase,3,narrow footpath for pedestrians
+footpath,description,1,"footpath, a narrow strip of paved or gravel surface used by people walking, along roads or across parks and open spaces"
+footpath,description,2,"footpath seen from above as a thin pale line of paving or gravel winding between lawns, trees or buildings"
+footpath,description,3,"footpath or pavement where pedestrians walk, a narrow surface separated from car traffic, running beside streets or through green areas"
+railway,synonym,1,railroad
+railway,synonym,2,rail track
+railway,synonym,3,rail line
+railway,phrase,1,railway with parallel rails
+railway,phrase,2,railway or tram track
+railway,phrase,3,railway line on ballast
+railway,description,1,"railway, a long narrow line of parallel steel rails on sleepers and gravel ballast, used by trains or trams"
+railway,description,2,"railway seen from above as thin parallel lines of track on a grey bed of gravel, running straight or in gentle curves"
+railway,description,3,"railway or tram track along which rail vehicles run, a pair of steel rails fixed to sleepers across a long, narrow corridor"
+playground,synonym,1,play area
+playground,synonym,2,play space
+playground,synonym,3,play park
+playground,phrase,1,playground with play equipment
+playground,phrase,2,playground with swings and slides
+playground,phrase,3,outdoor playground seen from above
+playground,description,1,"playground, a small outdoor area with play equipment such as swings, slides and climbing frames on sand, rubber or grass"
+playground,description,2,"playground seen from above as a small patch of colourful play equipment and soft ground, often next to houses, schools or parks"
+playground,description,3,"playground, an outdoor area set with slides, swings, sandpits or climbing structures, surrounded by benches and paths"
+rooftop solar,synonym,1,rooftop solar panels
+rooftop solar,synonym,2,roof-mounted solar
+rooftop solar,synonym,3,rooftop photovoltaics
+rooftop solar,phrase,1,rooftop solar panels on a building
+rooftop solar,phrase,2,rooftop solar installation on a roof
+rooftop solar,phrase,3,rooftop solar array on houses
+rooftop solar,description,1,"rooftop solar, dark rectangular photovoltaic panels mounted in neat rows on the roof of a building, covering part or all of it"
+rooftop solar,description,2,"rooftop solar seen from above as a grid of dark blue or black panels laid on a building's roof, following its slope"
+rooftop solar,description,3,"rooftop solar installation, solar panels fixed onto the roof of a house, shed or other building to make electricity from sunlight"
+pier,synonym,1,jetty
+pier,synonym,2,boat pier
+pier,synonym,3,landing stage
+pier,phrase,1,pier extending over the water
+pier,phrase,2,pier or floating pontoon dock
+pier,phrase,3,pier for mooring boats
+pier,description,1,"pier, a narrow platform or floating pontoon extending from the shore over the water, where boats moor and people walk"
+pier,description,2,"pier seen from above as a thin straight structure reaching out from the shoreline into the water, sometimes with boats alongside"
+pier,description,3,"pier or pontoon dock on a river or lake, a deck built over the water on posts or floats for boats to tie up"
+bridge,synonym,1,bridge structure
+bridge,synonym,2,bridge crossing
+bridge,synonym,3,crossing structure
+bridge,phrase,1,bridge over a river or road
+bridge,phrase,2,bridge spanning an obstacle
+bridge,phrase,3,bridge carrying a road or path
+bridge,description,1,"bridge, an elevated structure spanning a river, road, railway or valley that carries a road, railway or path across it"
+bridge,description,2,"bridge seen from above as a straight deck crossing water or another route, often casting a long shadow on what lies below"
+bridge,description,3,"bridge built to cross an obstacle such as a river or road, a raised deck supported by piers or arches with traffic on top"
+industrial area,synonym,1,industrial zone
+industrial area,synonym,2,industrial estate
+industrial area,synonym,3,factories and warehouses
+industrial area,phrase,1,industrial area with factories
+industrial area,phrase,2,industrial area with warehouses and yards
+industrial area,phrase,3,industrial area of factory buildings
+industrial area,description,1,"industrial area of large low factory buildings, warehouses, storage yards and depots with flat roofs and paved loading areas for trucks"
+industrial area,description,2,"industrial area seen from above as big flat-roofed halls, storage tanks and wide paved yards for loading goods"
+industrial area,description,3,"industrial area where goods are made, stored or handled, a district of factories, workshops and depots with large paved open spaces"

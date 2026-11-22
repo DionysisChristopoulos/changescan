@@ -1,0 +1,1005 @@
+id,term
+1,vegetation
+2,forest
+3,grassland
+4,shrubland
+5,cropland
+6,farmland
+7,soil
+8,bare soil
+9,desert
+10,sand
+11,water
+12,lake
+13,river
+14,reservoir
+15,wetland
+16,coastline
+17,ocean
+18,snow
+19,ice
+20,mountain
+21,hill
+22,urban area
+23,settlement
+24,residential area
+25,industrial area
+26,commercial area
+27,building
+28,road
+29,highway
+30,railway
+31,bridge
+32,airport
+33,port
+34,parking lot
+35,agricultural field
+36,plantation
+37,pasture
+38,mining area
+39,quarry
+40,construction site
+41,infrastructure
+42,power plant
+43,solar farm
+44,wind farm
+45,dam
+46,irrigation system
+47,floodplain
+48,burned area
+49,deforested area
+50,barren land
+51,dense vegetation
+52,sparse vegetation
+53,mixed vegetation
+54,evergreen forest
+55,deciduous forest
+56,plantation forest
+57,orchard
+58,vineyard
+59,rice field
+60,wheat field
+61,corn field
+62,harvested field
+63,fallow land
+64,irrigated field
+65,rainfed agriculture
+66,pastureland
+67,grazing land
+68,greenhouse
+69,agroforestry
+70,terraced field
+71,dense residential area
+72,sparse residential area
+73,suburban area
+74,urban core
+75,informal settlement
+76,industrial complex
+77,warehouse
+78,factory
+79,commercial district
+80,shopping center
+81,park
+82,amusement park
+83,storage units
+84,toll booth
+85,road network
+86,highway interchange
+87,roundabout
+88,rail yard
+89,overpass
+90,underpass
+91,parking structure
+92,concrete
+93,rubble
+94,power substation
+95,transmission lines
+96,water treatment facility
+97,wastewater treatment facility
+98,sewage treatment plant
+99,canal
+100,irrigation canal
+101,aqueduct
+102,pond
+103,fish pond
+104,aquaculture
+105,aquaculture facility
+106,clear water
+107,water pollution
+108,river delta
+109,estuary
+110,mangroves
+111,rocky terrain
+112,cliff
+113,plateau
+114,valley
+115,field
+116,crop field
+117,circular crop field
+118,baseball field
+119,football field
+120,basketball court
+121,tennis court
+122,green tennis court
+123,blue tennis court
+124,red tennis court
+125,blue court
+126,brown court
+127,sports field
+128,sports complex
+129,stadium
+130,swimming pool
+131,race track
+132,solar panels
+133,wind turbines
+134,dam reservoir
+135,hydroelectric facility
+136,marshland
+137,swamp
+138,tidal flat
+139,sediment plume
+140,river meander
+141,oxbow lake
+142,coastal erosion
+143,shoreline accretion
+144,reflective surface
+145,dark surface
+146,high albedo surface
+147,low albedo surface
+148,mixed land cover
+149,cloud cover
+150,cloud shadow
+151,marina
+152,shipyard
+153,fishing harbor
+154,container terminal
+155,logistics center
+156,freight terminal
+157,bus terminal
+158,railway station
+159,metro station
+160,parking garage
+161,oil refinery
+162,chemical plant
+163,cement plant
+164,steel plant
+165,glass factory
+166,paper mill
+167,food processing plant
+168,brewery
+169,distillery
+170,industrial park
+171,landfill
+172,scrapyard
+173,recycling facility
+174,hazardous waste facility
+175,incineration plant
+176,waste transfer station
+177,sludge treatment facility
+178,composting site
+179,ash disposal site
+180,tailings storage facility
+181,golf course
+182,tennis complex
+183,baseball stadium
+184,athletics track
+185,horse racing track
+186,playground
+187,theme park
+188,zoo
+189,botanical garden
+190,public garden
+191,beach
+192,beach resort
+193,coastal promenade
+194,boardwalk
+195,pier
+196,breakwater
+197,lighthouse
+198,coastal village
+199,island settlement
+200,cliff coast
+201,fish farm
+202,salt pond
+203,salt evaporation pond
+204,brackish water pond
+205,shrimp farm
+206,oyster farm
+207,aquaculture pond
+208,fish hatchery
+209,pond cluster
+210,water storage basin
+211,irrigation basin
+212,stormwater basin
+213,retention pond
+214,detention pond
+215,sedimentation basin
+216,water intake structure
+217,spillway
+218,flood control channel
+219,levee
+220,embankment
+221,grain silo complex
+222,livestock farm
+223,dairy farm
+224,poultry farm
+225,feedlot
+226,slaughterhouse
+227,agricultural depot
+228,farmyard
+229,rural settlement
+230,isolated farmhouse
+231,orchard plantation
+232,vineyard plantation
+233,olive grove
+234,fruit plantation
+235,tree nursery
+236,plant nursery
+237,greenhouse complex
+238,hydroponic farm
+239,vertical farm
+240,agricultural research station
+241,forest plantation
+242,tree farm
+243,logging site
+244,sawmill
+245,wood processing facility
+246,timber yard
+247,charcoal production site
+248,biomass power plant
+249,wood storage yard
+250,forest road
+251,solar power station
+252,wind power station
+253,energy substation
+254,gas power plant
+255,nuclear power plant
+256,energy storage facility
+257,battery storage site
+258,pumped storage facility
+259,energy control center
+260,utility hub
+261,airport terminal
+262,airport runway
+263,airport apron
+264,aircraft parking area
+265,air cargo terminal
+266,helipad
+267,military airbase
+268,air force base
+269,naval base
+270,military barracks
+271,training ground
+272,shooting range
+273,parade ground
+274,defense facility
+275,border checkpoint
+276,customs facility
+277,security checkpoint
+278,watchtower
+279,observation post
+280,radar station
+281,cemetery
+282,memorial park
+283,place of worship
+284,church
+285,mosque
+286,temple
+287,monastery
+288,pilgrimage site
+289,religious complex
+290,cultural heritage site
+291,archaeological site
+292,ruins
+293,historic district
+294,old town
+295,heritage village
+296,museum complex
+297,exhibition center
+298,convention center
+299,fairground
+300,event venue
+301,alpine village
+302,alpine resort
+303,ski resort
+304,ski slope
+305,snow covered settlement
+306,mountain village
+307,hillside village
+308,desert village
+309,oasis
+310,nomadic settlement
+311,coastal resort
+312,seaside town
+313,fishing village
+314,island village
+315,harbor town
+316,port city
+317,river port
+318,inland port
+319,canal port
+320,dry port
+321,desert highway
+322,mountain road
+323,coastal road
+324,forest road
+325,rural road
+326,urban arterial road
+327,service road
+328,access road
+329,gravel road
+330,dirt road
+331,high speed railway
+332,freight railway
+333,railway depot
+334,tram depot
+335,metro depot
+336,railway bridge
+337,railway tunnel
+338,road tunnel
+339,viaduct
+340,elevated rail line
+341,industrial port
+342,oil terminal
+343,gas terminal
+344,lng terminal
+345,fuel storage depot
+346,oil storage tanks
+347,petrochemical complex
+348,offshore platform
+349,offshore wind farm
+350,offshore oil platform
+351,coal power plant
+352,gas processing plant
+353,biogas plant
+354,waste to energy plant
+355,geothermal power plant
+356,hydropower station
+357,run of river plant
+358,thermal power station
+359,cooling towers
+360,energy distribution center
+361,open pit mine
+362,underground mine
+363,coal mine
+364,metal mine
+365,stone quarry
+366,limestone quarry
+367,gravel pit
+368,sand quarry
+369,clay pit
+370,extraction site
+371,tailings dam
+372,mine waste dump
+373,ore stockpile
+374,processing plant
+375,mineral processing facility
+376,smelter
+377,refining facility
+378,industrial furnace
+379,slag heap
+380,industrial residue site
+381,large farm
+382,small farm
+383,mixed crop farm
+384,livestock enclosure
+385,cattle farm
+386,sheep farm
+387,goat farm
+388,pig farm
+389,fish processing facility
+390,seafood processing plant
+391,greenfield agriculture
+392,irrigated cropland
+393,non irrigated cropland
+394,strip fields
+395,checkerboard fields
+396,center pivot irrigation
+397,circular irrigation field
+398,field irrigation system
+399,agricultural canal
+400,farm reservoir
+401,rice terraces
+402,terraced vineyard
+403,olive plantation
+404,citrus orchard
+405,banana plantation
+406,tea plantation
+407,coffee plantation
+408,sugarcane field
+409,cotton field
+410,oilseed field
+411,wet rice paddy
+412,dry rice paddy
+413,flooded rice field
+414,harvested rice field
+415,fish rice system
+416,aquaponics farm
+417,horticulture farm
+418,market garden
+419,plant nursery area
+420,seed production farm
+421,urban parkland
+422,city square
+423,plaza
+424,pedestrian zone
+425,urban playground
+426,urban sports park
+427,school campus
+428,university campus
+429,educational complex
+430,research campus
+431,hospital complex
+432,medical center
+433,clinic
+434,emergency facility
+435,fire station
+436,police station
+437,courthouse
+438,government complex
+439,administrative center
+440,civic center
+441,shopping district
+442,retail park
+443,wholesale market
+444,farmers market
+445,open air market
+446,covered market
+447,street market
+448,trade fair grounds
+449,exhibition park
+450,commercial plaza
+451,residential high rise
+452,residential low rise
+453,apartment blocks
+454,housing estate
+455,gated community
+456,row houses
+457,detached houses
+458,villa district
+459,mixed residential area
+460,student housing
+461,informal housing
+462,slum area
+463,temporary housing
+464,refugee camp
+465,worker housing
+466,construction camp
+467,industrial housing
+468,mining camp
+469,remote settlement
+470,seasonal settlement
+471,coastal wetland
+472,salt marsh
+473,mudflat
+474,tidal marsh
+475,intertidal zone
+476,river island
+477,braided river reach
+478,meandering river reach
+479,flooded forest
+480,swamp forest
+481,lake shoreline
+482,reservoir shoreline
+483,riverbank
+484,canal bank
+485,dam spillway
+486,dam crest
+487,dam embankment
+488,hydraulic structure
+489,water control structure
+490,water management facility
+491,desert plain
+492,sand dune field
+493,rock desert
+494,gravel desert
+495,semi arid landscape
+496,steppe landscape
+497,savanna landscape
+498,tundra landscape
+499,permafrost landscape
+500,polar research station
+501,volcanic crater
+502,lava field
+503,volcanic cone
+504,geothermal field
+505,fumarole field
+506,hot spring area
+507,caldera
+508,ash plain
+509,volcanic island
+510,volcanic plateau
+511,glacier
+512,glacier tongue
+513,glacier terminus
+514,ice cap
+515,ice sheet
+516,ice shelf
+517,crevasse field
+518,ice covered lake
+519,frozen river
+520,polar ice field
+521,arctic settlement
+522,antarctic research station
+523,polar airstrip
+524,polar camp
+525,polar coastline
+526,polar harbor
+527,icebreaker port
+528,ice road
+529,frozen tundra
+530,polar desert
+531,coral reef
+532,barrier reef
+533,fringing reef
+534,reef lagoon
+535,atoll
+536,coral island
+537,reef flat
+538,seagrass meadow
+539,kelp forest
+540,marine reserve
+541,offshore fish cages
+542,offshore aquaculture
+543,offshore research platform
+544,offshore wind substation
+545,offshore service port
+546,coastal aquaculture farm
+547,seaweed farm
+548,algae farm
+549,coastal fishery
+550,fish landing site
+551,desert oasis town
+552,desert agriculture
+553,desert farm
+554,desert irrigation system
+555,desert canal
+556,desert solar plant
+557,desert military base
+558,desert airstrip
+559,desert industrial site
+560,desert research station
+561,mountain pass
+562,mountain ridge
+563,mountain valley
+564,glacial valley
+565,u shaped valley
+566,v shaped valley
+567,karst landscape
+568,limestone karst
+569,sinkhole field
+570,karst spring
+571,cave entrance
+572,underground facility
+573,subterranean storage
+574,bunker complex
+575,missile silo
+576,underground mine entrance
+577,tunnel portal
+578,underground parking
+579,underground depot
+580,underground research facility
+581,airport control tower
+582,airport hangars
+583,aircraft maintenance area
+584,airport fuel depot
+585,airport logistics area
+586,airport cargo apron
+587,airport service roads
+588,airport perimeter
+589,airport parking area
+590,airport security zone
+591,naval dockyard
+592,naval shipyard
+593,submarine base
+594,coast guard station
+595,naval training facility
+596,shipbreaking yard
+597,ship repair yard
+598,dry dock
+599,slipway
+600,marine industrial zone
+601,urban landfill
+602,rural landfill
+603,illegal dumping site
+604,waste sorting facility
+605,waste collection depot
+606,urban recycling center
+607,industrial recycling plant
+608,construction waste site
+609,demolition waste site
+610,hazardous waste dump
+611,cement storage yard
+612,construction material depot
+613,brick factory
+614,precast concrete plant
+615,asphalt plant
+616,bitumen storage
+617,road material stockpile
+618,gravel stockpile
+619,sand stockpile
+620,construction supply yard
+621,urban water reservoir
+622,covered reservoir
+623,open water tank
+624,water tower
+625,water pumping station
+626,desalination plant
+627,brine disposal pond
+628,water intake canal
+629,urban canal
+630,water conveyance system
+631,sewer outfall
+632,stormwater outfall
+633,urban drainage canal
+634,combined sewer overflow
+635,urban flood channel
+636,retention reservoir
+637,flood storage basin
+638,stormwater pond
+639,urban waterway
+640,canal junction
+641,agricultural research farm
+642,experimental crop field
+643,seed testing field
+644,plant breeding station
+645,soil testing site
+646,agricultural training center
+647,extension service farm
+648,demonstration farm
+649,precision agriculture field
+650,smart farming facility
+651,livestock enclosure complex
+652,open grazing area
+653,seasonal pasture
+654,alpine pasture
+655,transhumance route
+656,herding camp
+657,shearing station
+658,livestock market
+659,animal holding pens
+660,veterinary facility
+661,grain terminal
+662,grain loading facility
+663,grain export terminal
+664,grain processing plant
+665,flour mill
+666,rice mill
+667,sugar mill
+668,oil mill
+669,feed mill
+670,agricultural processing zone
+671,forest nursery
+672,reforestation site
+673,tree plantation rows
+674,forest access road
+675,firebreak
+676,forest clearing
+677,forest camp
+678,logging camp
+679,forest monitoring station
+680,forest research area
+681,urban riverfront
+682,waterfront development
+683,river promenade
+684,canal promenade
+685,harbor promenade
+686,coastal boardwalk
+687,urban marina
+688,leisure harbor
+689,cruise terminal
+690,passenger port
+691,urban heat island area
+692,industrial heat source
+693,thermal power exhaust area
+694,cooling pond
+695,industrial cooling basin
+696,thermal discharge area
+697,thermal anomaly zone
+698,heated water outlet
+699,thermal plume
+700,thermal industrial site
+701,military training area
+702,military vehicle depot
+703,armored vehicle yard
+704,artillery range
+705,military storage depot
+706,ammunition depot
+707,military logistics base
+708,forward operating base
+709,defense industrial plant
+710,defense testing ground
+711,space launch facility
+712,launch pad
+713,rocket assembly building
+714,spaceport
+715,satellite ground station
+716,tracking antenna array
+717,space research center
+718,astronomy observatory
+719,radio telescope
+720,deep space antenna
+721,hydrological monitoring station
+722,meteorological station
+723,weather radar site
+724,climate monitoring station
+725,air quality monitoring station
+726,environmental sensor site
+727,observation tower
+728,remote sensing calibration site
+729,ground truth site
+730,reference target field
+731,industrial estate
+732,technology park
+733,business park
+734,innovation campus
+735,science park
+736,startup campus
+737,office park
+738,corporate headquarters
+739,data center
+740,server farm
+741,telecommunication tower
+742,cell tower site
+743,antenna field
+744,broadcast station
+745,radio transmitter
+746,telecom exchange
+747,fiber optic hub
+748,communication facility
+749,telecom compound
+750,signal relay station
+751,rail maintenance depot
+752,locomotive depot
+753,rolling stock yard
+754,railway workshop
+755,railway inspection site
+756,railway control center
+757,railway signaling station
+758,railway power substation
+759,railway service area
+760,railway logistics center
+761,road maintenance yard
+762,highway service area
+763,rest area
+764,truck stop
+765,weigh station
+766,toll plaza
+767,road inspection station
+768,traffic control center
+769,road operations center
+770,transport maintenance depot
+771,urban redevelopment area
+772,former industrial site
+773,brownfield site
+774,industrial ruin
+775,abandoned factory
+776,abandoned warehouse
+777,abandoned settlement
+778,ghost town
+779,deserted village
+780,relocated settlement
+781,coastal cliff village
+782,river delta village
+783,lakeside village
+784,forest village
+785,mountain hamlet
+786,plateau settlement
+787,valley settlement
+788,coastal hamlet
+789,island hamlet
+790,remote village
+791,urban fringe agriculture
+792,peri urban farmland
+793,urban market gardens
+794,green belt area
+795,urban agriculture
+796,rooftop greenhouses
+797,community gardens
+798,urban farming plots
+799,allotment gardens
+800,urban horticulture area
+801,desert research camp
+802,forest research camp
+803,mountain research camp
+804,marine research base
+805,coastal research station
+806,river research station
+807,wetland research site
+808,agricultural field station
+809,ecological observatory
+810,biodiversity monitoring site
+811,heritage fort
+812,castle
+813,city walls
+814,ancient theater
+815,amphitheater
+816,ancient harbor
+817,ancient road
+818,ruined temple
+819,ancient settlement
+820,archaeological landscape
+821,festival grounds
+822,temporary event site
+823,exhibition grounds
+824,fairgrounds
+825,open air arena
+826,concert venue
+827,outdoor amphitheater
+828,cultural park
+829,heritage park
+830,historic park
+831,urban cemetery
+832,rural cemetery
+833,military cemetery
+834,memorial site
+835,crematorium
+836,funeral complex
+837,mausoleum
+838,graveyard
+839,burial ground
+840,heritage cemetery
+841,urban quarry
+842,abandoned quarry
+843,restored quarry
+844,flooded quarry
+845,stone cutting site
+846,dimension stone quarry
+847,aggregate quarry
+848,mineral extraction zone
+849,resource extraction site
+850,raw material zone
+851,river monitoring buoy
+852,lake monitoring buoy
+853,coastal buoy field
+854,offshore buoy
+855,marine navigation aid
+856,lighthouse complex
+857,coastal signal station
+858,harbor control tower
+859,port authority complex
+860,marine safety facility
+861,airport perimeter road
+862,runway safety area
+863,airport rescue station
+864,airport fire station
+865,airport weather station
+866,airport radar site
+867,airport maintenance yard
+868,airport service depot
+869,airport training facility
+870,airport logistics park
+871,industrial greenhouse
+872,vertical greenhouse
+873,climate controlled greenhouse
+874,hydroponic greenhouse
+875,aquaponic greenhouse
+876,research greenhouse
+877,commercial greenhouse
+878,nursery greenhouse
+879,plant propagation center
+880,horticulture complex
+881,coastal erosion control structure
+882,beach nourishment site
+883,coastal dune restoration
+884,coastal monitoring station
+885,shore protection structure
+886,breakwater field
+887,coastal groyne field
+888,harbor protection system
+889,coastal engineering site
+890,coastal management facility
+891,urban lighting facility
+892,street lighting depot
+893,traffic signal facility
+894,urban infrastructure depot
+895,public works yard
+896,municipal service depot
+897,city maintenance facility
+898,urban operations center
+899,municipal logistics yard
+900,urban utility yard
+901,forest fire lookout
+902,fire observation tower
+903,firefighting base
+904,firefighting airstrip
+905,fire retardant depot
+906,emergency response base
+907,disaster response camp
+908,civil protection center
+909,emergency operations center
+910,rescue coordination center
+911,coastal salt works
+912,salt harvesting site
+913,solar salt pans
+914,brine concentration ponds
+915,industrial salt facility
+916,chemical evaporation ponds
+917,mineral evaporation ponds
+918,industrial brine ponds
+919,salt processing plant
+920,salt storage yard
+921,urban industrial corridor
+922,industrial logistics corridor
+923,energy transmission corridor
+924,transportation corridor
+925,utility corridor
+926,service corridor
+927,infrastructure corridor
+928,industrial service road
+929,logistics corridor
+930,development corridor
+931,urban observation deck
+932,scenic viewpoint
+933,mountain viewpoint
+934,coastal viewpoint
+935,lookout platform
+936,observation hill
+937,panoramic viewpoint
+938,tourist viewpoint
+939,scenic overlook
+940,viewpoint facility
+941,river ferry crossing
+942,ferry terminal
+943,vehicle ferry terminal
+944,passenger ferry terminal
+945,island ferry port
+946,river ferry dock
+947,coastal ferry port
+948,transport ferry hub
+949,marine transport terminal
+950,water transport hub
+951,urban art district
+952,cultural quarter
+953,creative industry zone
+954,media district
+955,film studio complex
+956,television production site
+957,recording studio complex
+958,performance arts center
+959,creative campus
+960,cultural production site
+961,remote sensing test site
+962,satellite calibration site
+963,ground calibration target
+964,reflectance calibration field
+965,radar calibration site
+966,geometric calibration site
+967,atmospheric calibration site
+968,instrument testing site
+969,experimental test range
+970,calibration target area
+971,industrial water intake
+972,industrial water discharge
+973,industrial cooling intake
+974,industrial cooling discharge
+975,industrial pipeline facility
+976,pipeline pumping station
+977,oil pipeline terminal
+978,gas pipeline terminal
+979,pipeline control station
+980,energy pipeline hub
+981,urban micro park
+982,pocket park
+983,green roof complex
+984,urban green corridor
+985,urban tree nursery
+986,street tree corridor
+987,urban green infrastructure
+988,ecological urban park
+989,urban biodiversity site
+990,urban nature reserve
+991,remote airstrip
+992,gravel airstrip
+993,desert airstrip
+994,jungle airstrip
+995,mountain airstrip
+996,temporary airstrip
+997,bush airstrip
+998,emergency airstrip
+999,remote landing strip
+1000,field airstrip
+1001,cleared land
+1002,deforested land
+1003,residential neighborhood
+1004,asphalt parking lot

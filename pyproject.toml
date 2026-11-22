@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "changescan"
+version = "1.0.0"
+description = "ChangeScan: open-vocabulary change localization in Earth observation with frozen VLMs"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["numpy", "torch>=2.1", "pillow", "tqdm", "open_clip_torch>=2.24", "huggingface_hub"]
+
+[project.optional-dependencies]
+mllm = ["transformers>=4.57", "qwen-vl-utils", "accelerate"]
+
+[project.scripts]
+changescan = "changescan.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["changescan*", "third_party*"]
+
+[tool.setuptools.package-data]
+"changescan.assets" = ["*.json", "*.csv"]
