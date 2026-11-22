@@ -1,0 +1,94 @@
+--- a/quacs/evaluation/evaluator.py
++++ b/quacs/evaluation/evaluator.py
+@@ -549,6 +549,13 @@
+         self.logger.info("[MULTITEMPORAL] Starting retrieval evaluation")
+         self.logger.info("=" * 80)
+ 
++        # EVAL_SAVE_CANDIDATES: keep the score of every (query, pair) for candidates.csv.gz.
++        self._candidate_rows = (
++            []
++            if bool(getattr(getattr(self, "config", None), "EVAL_SAVE_CANDIDATES", False))
++            else None
++        )
++
+         txt_encoder.eval()
+         if self.qan is not None:
+             self.qan.eval()
+@@ -561,6 +568,13 @@
+         query_cfgs = build_query_configs(1.0)
+         query_names = list(query_cfgs.keys())
+         query_texts = [cfg["pretty_name"] for cfg in query_cfgs.values()]
++        queries_json = getattr(self.config, "EVAL_QUERIES_JSON", None)
++        if queries_json:  # any query set: {"queries": [{"key": ..., "text": ...}, ...]}
++            import json
++            with open(queries_json) as f:
++                rows = json.load(f)["queries"]
++            query_names = [row["key"] for row in rows]
++            query_texts = [row["text"] for row in rows]
+ 
+         # -------------------------------------------------
+         # 2. Encode queries
+@@ -700,6 +714,10 @@
+                 sim_np=sim_np,
+                 qan_out=qan_out,
+             )
++            if self._candidate_rows is not None:
++                self._candidate_rows.append(
++                    (qname, query, np.asarray(scores, dtype=np.float64).reshape(-1))
++                )
+ 
+             seq_pos_for_q = seq_pos_for_all_q.get(qname, {})
+             num_pos_total = len(seq_pos_for_q)
+@@ -852,6 +870,13 @@
+                 "pair_Recall": query_pair_recall,
+                 "sequence_Recall": query_sequence_recall,
+             }
++
++        if not global_best_scores:
++            # No query has positives (inputs without labels): only the score dump is written.
++            self.logger.warning("No query has positive sequences: metrics skipped")
++            if self._candidate_rows is not None:
++                self._write_candidates()
++            return {"summary": {}, "queries": results}
+ 
+         # -------------------------------------------------
+         # 8. FINAL SUMMARY (PAPER-CORRECT)
+@@ -919,11 +944,38 @@
+         }
+ 
+         self._log_summary(results, summary)
++        if self._candidate_rows is not None:
++            self._write_candidates()
++
+         return {
+             "summary": summary,
+             "queries": results,
+         }
+ 
++    def _write_candidates(self):
++        """One row per (query, pair) with the ranking score: <LOG_DIR>/candidates.csv.gz."""
++        import csv
++        import gzip
++        import os
++
++        out = os.path.join(self.config.LOG_DIR, "candidates.csv.gz")
++        tmp = out + ".tmp"
++        with gzip.open(tmp, "wt", newline="", compresslevel=4) as f:
++            writer = csv.writer(f)
++            writer.writerow(
++                ["query", "internal_key", "dataset", "path", "t_before", "t_after", "score"]
++            )
++            for qname, query, scores in self._candidate_rows:
++                if scores.shape[0] != len(self.filenames):
++                    raise ValueError(f"{qname}: {scores.shape[0]} scores for {len(self.filenames)} pairs")
++                for meta, score in zip(self.filenames, scores):
++                    writer.writerow(
++                        [query, qname, meta["dataset"], meta["path"],
++                         meta["t_before"], meta["t_after"], repr(float(score))]
++                    )
++        os.replace(tmp, out)
++        self.logger.info("Saved per-pair candidate scores to %s", out)
++
+     def _log_summary(self, results, summary):
+         self.logger.info("\n=== BEST-per-sequence Retrieval Metrics (sequence-level positives) ===")
+         header = (

@@ -208,8 +208,37 @@ mAP (%) of where (S), when (T), and where and when (ST). Methods are grouped by 
 | *MLLM:* temporal choice, pair reranker | Qwen3-VL 8B | 31.5 | 78.0 | 10.0 | 33.4 | 54.3 | 8.2 |
 | **ChangeScan** | Qwen3-VL-Emb. 8B | **49.0** | **79.7** | **29.3** | **39.5** | **57.6** | **13.8** |
 
-TODO: commands for every baseline row (`baselines/`), and the released candidate scores of every row, which
-`changescan evaluate` re-scores without a GPU.
+**Re-score any row without a GPU.** The candidate scores of every row are released in
+[`candidates.tar.gz`](https://vrg.fel.cvut.cz/changescan/candidates.tar.gz) (411 MB), one folder per dataset, with
+`rows.json` listing the files of each row and its numbers in the paper:
+
+```bash
+wget https://vrg.fel.cvut.cz/changescan/candidates.tar.gz && tar -xzf candidates.tar.gz
+# sha256 2ac0433b0543ec8ceef51b8f46b93ac9292039f13c6d2555427e3a21e29afa92
+changescan evaluate --archive data/fcprague --dataset fcprague --where candidates/fcprague/segearth_ov.csv.gz --steps
+# mAP_S 29.7 mAP_T 52.5 mAP_ST 8.5
+changescan random   --archive data/fcprague --dataset fcprague          # the Random row (mean of 20 seeds)
+```
+
+`--steps` applies the protocol of the paper to a baseline that scores all image pairs: where is ranked over all pairs,
+when and where-and-when over the steps of additions and reductions and all pairs of transitions, with the same scores.
+Change points score only those candidates, so they are evaluated without `--steps`; temporal choice ranks locations
+by a score of its own (`--where-locations`, `--when-locations`).
+
+**Change points and classify-compare** run on the GeoRSCLIP Index, on CPU in about a minute
+(BOCPD: a few minutes):
+
+```bash
+for m in cusum bocpd linear_segmentation top1_states probabilities_states probabilities_corpus; do
+  changescan baseline --index indexes/fcprague_georsclip_l14.pt --dataset fcprague --method $m --out runs/$m.csv.gz
+done
+changescan evaluate --archive data/fcprague --dataset fcprague --where runs/cusum.csv.gz          # change points
+changescan evaluate --archive data/fcprague --dataset fcprague --where runs/top1_states.csv.gz --steps
+```
+
+**Segmentation, change detection, MLLMs and Text-ITSR** are wrappers around the official code and models, in
+[`baselines/`](baselines): see [`baselines/ovcd`](baselines/ovcd), [`baselines/mllm`](baselines/mllm) and
+[`baselines/text_itsr`](baselines/text_itsr).
 </details>
 
 <details>
@@ -319,9 +348,10 @@ changescan/
 │   ├── queries.py         # query sets of FCEarth (32) and FCPrague (42)
 │   ├── prompts.py         # templates and instructions
 │   ├── data.py            # archives
-│   ├── cli.py             # changescan index | run | evaluate | query
+│   ├── baselines/         # change points and classify-compare on the Index
+│   ├── cli.py             # changescan index | run | evaluate | query | baseline | random
 │   └── assets/            # queries, label groups, the 1,000-term corpus
-├── baselines/             # TODO: every baseline of Table 2
+├── baselines/             # wrappers: segmentation and change detection (ovcd), MLLMs, Text-ITSR
 ├── data/wordings.csv      # reworded states of the wording study (supplementary)
 └── third_party/           # Qwen3-VL-Embedding (Apache 2.0)
 ```

@@ -10,3 +10,8 @@ data/fcprague/
 indexes/
 runs/
 checkpoints/
+
+# baselines: cloned third-party code, weights, caches, internal notes
+baselines/ovcd/third_party/
+baselines/ovcd/weights/
+**/PORTING_NOTES.md

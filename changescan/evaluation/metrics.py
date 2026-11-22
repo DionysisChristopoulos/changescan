@@ -59,9 +59,10 @@ def _match(ranked, targets, delta, mode) -> list:
     return hits
 
 
-def _prepare(q, cand_q, all_locs, unscored):
+def _prepare(q, cand_q, all_locs, unscored, loc_scores_q=None):
     """Per location: intervals by (score desc, tie-break), location score, predicted interval; duplicates keep their
-    max score; with unscored='last', every unscored interval follows, at score -inf."""
+    max score; with unscored='last', every unscored interval follows, at score -inf. The location score is the best
+    candidate's score, or `loc_scores_q[loc]` when a method scores locations separately."""
     out = {}
     for loc, lst in cand_q.items():
         best = {}
@@ -73,7 +74,8 @@ def _prepare(q, cand_q, all_locs, unscored):
             continue
         order = sorted(best.items(), key=lambda kv: (-kv[1], tiebreak(q, loc[0], loc[1], kv[0][0], kv[0][1])))
         cs = [p for p, _ in order]
-        out[loc] = {"cands": cs, "scores": [s for _, s in order], "pred": cs[0], "loc_score": order[0][1]}
+        ls = order[0][1] if loc_scores_q is None else float(loc_scores_q.get(loc, float("nan")))
+        out[loc] = {"cands": cs, "scores": [s for _, s in order], "pred": cs[0], "loc_score": ls}
     if unscored == "last":
         for key, T in all_locs:
             d = out.get(key)
@@ -83,9 +85,14 @@ def _prepare(q, cand_q, all_locs, unscored):
             if d is None:
                 if not miss:
                     continue
-                out[key] = d = {"cands": [], "scores": [], "pred": miss[0], "loc_score": float("-inf")}
+                ls = float("-inf") if loc_scores_q is None else float(loc_scores_q.get(key, float("-inf")))
+                out[key] = d = {"cands": [], "scores": [], "pred": miss[0], "loc_score": ls}
             d["cands"] = d["cands"] + miss
             d["scores"] = d["scores"] + [float("-inf")] * len(miss)
+    if loc_scores_q is not None:                      # locations scored without candidates
+        for loc, s in loc_scores_q.items():
+            if loc not in out and math.isfinite(float(s)):
+                out[loc] = {"cands": [], "scores": [], "pred": None, "loc_score": float(s)}
     return out
 
 
@@ -141,13 +148,14 @@ def evaluate_query(q, gt, prep, deltas, modes, unscored):
     return res, micro
 
 
-def evaluate(gt, cands, deltas=(0, 1), modes=("max",), unscored="last") -> dict:
-    """-> {"mAP": {"S", "T", "ST"} in %, "macro": all macro metrics, "micro": ..., "per_query": ...}"""
+def evaluate(gt, cands, loc_scores=None, deltas=(0, 1), modes=("max",), unscored="last") -> dict:
+    """-> {"mAP": {"S", "T", "ST"} in %, "macro": all macro metrics, "micro": ..., "per_query": ...}
+    loc_scores: optional {query: {location key: score}} for methods that rank locations by their own score."""
     assert unscored in ("drop", "last")
     all_locs = [(l.key, l.T) for l in gt.locations]
     per_query, pooled, pooled_n, tloc = {}, defaultdict(list), defaultdict(int), defaultdict(list)
     for q in [x.key for x in gt.queries]:
-        prep = _prepare(q, cands.get(q, {}), all_locs, unscored)
+        prep = _prepare(q, cands.get(q, {}), all_locs, unscored, None if loc_scores is None else loc_scores.get(q, {}))
         res, micro = evaluate_query(q, gt, prep, deltas, modes, unscored)
         per_query[q] = res
         if micro is None:
