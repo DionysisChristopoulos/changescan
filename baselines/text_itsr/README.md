@@ -11,9 +11,23 @@ branch `updated_code_quacs`. This folder holds only the adapter: a small patch t
 of every (query, pair), and `to_candidates.py`, which writes its inputs for our archives and converts its scores to our
 candidate format.
 
-## Checkpoints
+## Checkpoint, training captions and config
 
-TODO: the trained TFF checkpoint (epoch 20) is available on request.
+Everything needed to run or retrain the Text-ITSR row of Table 2 is released:
+
+| File | What |
+|:--|:--|
+| [`textitsr_tff_georsclip_l14_epoch20.pth`](https://vrg.fel.cvut.cz/changescan/textitsr_tff_georsclip_l14_epoch20.pth) (329 MB) | the trained TFF heads at epoch 20 (`ImgNet`, `TxtNet`, `logit_scale`; the GeoRSCLIP backbone is frozen and not included), sha256 `bd1e7b2793de9aafd5e160407f1a0204a25771e69a0493d5901db669c70805d1` |
+| [`configs/textitsr_tff_georsclip_l14.json`](configs/textitsr_tff_georsclip_l14.json) | the full training config of the textITSR code (paths as placeholders: `<DATA>`, `<WEIGHTS>`) |
+| [`data/`](data) | the bitemporal change captions we built for QFabric (131 locations, 2,924 samples) and fMoW (193 locations, 7,694 samples) training sequences, as JSONL (`gunzip -k` before use) |
+
+```bash
+wget https://vrg.fel.cvut.cz/changescan/textitsr_tff_georsclip_l14_epoch20.pth
+```
+
+The QFabric and fMoW training images come from the [TEOChatlas](https://huggingface.co/datasets/jirvin16/TEOChatlas)
+training data, one folder per location (`AOI_QF_INSTRUCT_*`, `AOI_FMOW_INSTRUCT_*`) with one image per date, named as
+in the caption files. LEVIR-CC, SECOND-CC and Dubai-CC are used as released by their authors.
 
 ## Setup
 

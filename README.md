@@ -1,12 +1,11 @@
-<!-- DRAFT 2026-11-22. TODO before the repo goes public: affiliations, arXiv link, citation key/year, funding. -->
+<!-- DRAFT 2026-12-02. Before the repo goes public: arXiv badge + citation once the paper is on arXiv, news date. -->
 <div align="center">
 <h1>Finding Changes on Earth: Open-Vocabulary Change Localization in Earth Observation</h1>
 
-[Dionysis Christopoulos](https://dionysischristopoulos.github.io/), [Bill Psomas](https://billpsomas.github.io/), [Sotirios Spanos](https://openreview.net/profile?id=~Sotirios_Spanos2), [Valerio Marsocci](https://sites.google.com/uniroma1.it/valeriomarsocci), [Valsamis Ntouskos](https://openreview.net/profile?id=~Valsamis_Ntouskos1), [Giorgos Tolias](https://cmp.felk.cvut.cz/~toliageo/), [Konstantinos Karantzalos](https://users.ntua.gr/karank/)
+[Dionysis Christopoulos](https://dionysischristopoulos.github.io/)<sup>1</sup>, [Bill Psomas](https://billpsomas.github.io/)<sup>2</sup>, [Sotirios Spanos](https://openreview.net/profile?id=~Sotirios_Spanos2)<sup>1</sup>, [Valerio Marsocci](https://sites.google.com/uniroma1.it/valeriomarsocci)<sup>3</sup>, [Valsamis Ntouskos](https://openreview.net/profile?id=~Valsamis_Ntouskos1)<sup>4</sup>, [Giorgos Tolias](https://cmp.felk.cvut.cz/~toliageo/)<sup>2</sup>, [Konstantinos Karantzalos](https://users.ntua.gr/karank/)<sup>1</sup>
 
-<!-- TODO: affiliations -->
+<sup>1</sup>National Technical University of Athens &nbsp; <sup>2</sup>VRG, FEE, Czech Technical University in Prague &nbsp; <sup>3</sup>European Space Agency &nbsp; <sup>4</sup>Mercatorum University
 
-[![arXiv](https://img.shields.io/badge/arXiv-TODO-b31b1b.svg)](#)
 [![Project Page](https://img.shields.io/badge/-Project_Page-green.svg?colorA=333&logo=html5)](https://vrg.fel.cvut.cz/changescan/)
 [![FCEarth](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-FCEarth-blue)](https://huggingface.co/datasets/billpsomas/FCEarth)
 [![FCPrague](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-FCPrague-blue)](https://huggingface.co/datasets/billpsomas/FCPrague)
@@ -97,7 +96,7 @@ matrix products: 0.01 s with GeoRSCLIP and 0.2 s with WeMM-Embedding 9B on FCPra
 | Locations | 1,529 | 1,178 tiles of 256 m × 256 m |
 | Images per location | 3 to 8 | 9 (2004, 2007, ..., 2023) |
 | Imagery | satellite, several sensors and resolutions | aerial orthophotos, 50 cm, 512 × 512 px |
-| Sources | DEN, fMoW and QFabric (via TEOChatlas) | ČÚZK archival orthophotos |
+| Sources | DynamicEarthNet; fMoW and QFabric (via TEOChatlas) | ČÚZK archival orthophotos |
 | Queries | 32 | 42 (25 shared with FCEarth) |
 | Ground truth | tracks: one region per change with a label in every image | tracks with a box and a label in every image |
 
@@ -361,11 +360,11 @@ changescan/
 If you find ChangeScan, FCEarth or FCPrague useful, please consider starring ⭐ the repository and citing 📚 our paper:
 
 ```bibtex
-@article{christopoulos2026finding,
+@misc{christopoulos2026finding,
     title={Finding Changes on Earth: Open-Vocabulary Change Localization in Earth Observation},
     author={Christopoulos, Dionysis and Psomas, Bill and Spanos, Sotirios and Marsocci, Valerio and Ntouskos, Valsamis and Tolias, Giorgos and Karantzalos, Konstantinos},
-    journal={arXiv preprint arXiv:TODO},
-    year={2026}
+    year={2026},
+    howpublished={\url{https://vrg.fel.cvut.cz/changescan}}
 }
 ```
 
@@ -374,18 +373,39 @@ If you find ChangeScan, FCEarth or FCPrague useful, please consider starring ⭐
 - The code is released under the MIT License, see [LICENSE](LICENSE).
 - The FCEarth and FCPrague annotations are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - FCPrague images: Archival Orthophoto of the Czech Republic © ČÚZK, redistributed under ČÚZK's terms with the source
-  and year of each image credited. FCEarth images keep the licenses of their sources (DEN, fMoW, QFabric).
-- `third_party/qwen3_vl_embedding` is under the Apache License 2.0.
+  and year of each image credited.
+- FCEarth images keep the licenses of the datasets they come from:
+  [DynamicEarthNet](https://mediatum.ub.tum.de/1650201) (Planet Fusion imagery) under CC BY-SA 4.0;
+  [fMoW](https://github.com/fMoW/dataset) under the
+  [Functional Map of the World Challenge Public License](https://github.com/fMoW/dataset/blob/master/LICENSE)
+  (non-commercial, share-alike); [QFabric](https://huggingface.co/datasets/labaerien/qfabric) under CC BY-NC 4.0
+  (non-commercial). FCEarth as a whole is therefore for non-commercial research use.
+- `third_party/qwen3_vl_embedding` and `baselines/mllm/third_party/qwen3_vl_reranker` are under the Apache License 2.0.
+- Baselines: the third-party code that `baselines/ovcd/setup.sh` clones, and every model the baselines download, keep
+  their own licenses; nothing of it is copied here. At the commits we pin: SCLIP is MIT; pytorch-change-models
+  (AnyChange) and the MM-Grounding-DINO port are Apache 2.0; SAM 3 is under the SAM License; ClearCLIP states the NTU
+  S-Lab License 1.0 (non-commercial); SegEarth-OV (Apache 2.0 upstream, added after our commit) and DynamicEarth carry
+  no license file. Please check these terms before any use beyond research.
 
 # Acknowledgments
 
 - VLMs via [OpenCLIP](https://github.com/mlfoundations/open_clip) and [Transformers](https://github.com/huggingface/transformers);
   Qwen3-VL-Embedding from [QwenLM/Qwen3-VL-Embedding](https://github.com/QwenLM/Qwen3-VL-Embedding).
-- FCEarth builds on DEN, fMoW and QFabric, taken from the [TEOChatlas](https://github.com/ermongroup/TEOChat) release;
-  the QFabric locations are courtesy of its authors.
+- FCEarth builds on [DynamicEarthNet](https://mediatum.ub.tum.de/1650201), and on fMoW and QFabric as compiled in the
+  [TEOChatlas](https://github.com/ermongroup/TEOChat) release; the QFabric locations are courtesy of its authors.
 - FCPrague imagery: [ČÚZK](https://cuzk.gov.cz/), the Czech Office for Surveying, Mapping and Cadastre.
-- TODO: funding and the LUMI allocation of this project.
+- This work was supported by the EU Horizon Europe programme MSCA PF RAVIOLI (No. 101205297) and the GACR grant
+  GA26-24228S.
+- We acknowledge VSB – Technical University of Ostrava, IT4Innovations National Supercomputing Center, Czech Republic,
+  for awarding this project (OPEN-37-9) access to the LUMI supercomputer, owned by the EuroHPC Joint Undertaking, hosted
+  by CSC (Finland) and the LUMI consortium, through the Ministry of Education, Youth and Sports of the Czech Republic via
+  the e-INFRA CZ project (ID: 90254).
+- We acknowledge the EuroHPC Joint Undertaking for awarding this project access to the EuroHPC supercomputer LUMI,
+  hosted by CSC (Finland) and the LUMI consortium, through the EuroHPC AI for Science and Collaborative EU Projects
+  access call (EHPC-AIF-2026SC04-325).
+- We also acknowledge the EuroHPC Joint Undertaking for awarding access to the EuroHPC supercomputer LEONARDO, hosted by
+  CINECA (Italy) and the LEONARDO consortium, through a EuroHPC Development Access call (EHPC-DEV-2025D06-091).
 
 # Contact
 
-TODO
+For questions, please open an [issue](https://github.com/billpsomas/changescan/issues) on GitHub.
