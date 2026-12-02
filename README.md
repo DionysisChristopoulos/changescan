@@ -122,7 +122,7 @@ and `images/`.
 # Installation
 
 ```bash
-git clone https://github.com/billpsomas/changescan.git
+git clone https://github.com/DionysisChristopoulos/changescan.git
 cd changescan
 python -m venv venv && source venv/bin/activate
 pip install -e .            # ChangeScan with the CLIP-style VLMs
@@ -408,4 +408,4 @@ If you find ChangeScan, FCEarth or FCPrague useful, please consider starring ⭐
 
 # Contact
 
-For questions, please open an [issue](https://github.com/billpsomas/changescan/issues) on GitHub.
+For questions, please open an [issue](https://github.com/DionysisChristopoulos/changescan/issues) on GitHub.
