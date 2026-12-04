@@ -213,7 +213,7 @@ mAP (%) of where (S), when (T), and where and when (ST). Methods are grouped by 
 
 ```bash
 wget https://vrg.fel.cvut.cz/changescan/candidates.tar.gz && tar -xzf candidates.tar.gz
-# sha256 2ac0433b0543ec8ceef51b8f46b93ac9292039f13c6d2555427e3a21e29afa92
+# sha256 6d9d0a0920cb396513041f600f02e3b16670988751235883c8f3ea5fc1e4f595
 changescan evaluate --archive data/fcprague --dataset fcprague --where candidates/fcprague/segearth_ov.csv.gz --steps
 # mAP_S 29.7 mAP_T 52.5 mAP_ST 8.5
 changescan random   --archive data/fcprague --dataset fcprague          # the Random row (mean of 20 seeds)
