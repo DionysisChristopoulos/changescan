@@ -6,7 +6,7 @@
 #   bash baselines/ovcd/setup.sh segment    # SegEarth-OV, ClearCLIP, SCLIP, SAM 3
 #   bash baselines/ovcd/setup.sh detect     # AnyChange, DynamicEarth M-C-I and I-M-C
 # Paths: OVCD_THIRD_PARTY (default baselines/ovcd/third_party), OVCD_WEIGHTS (default baselines/ovcd/weights).
-# SAM 3 weights are gated on Hugging Face: accept the terms of facebook/sam3 and `huggingface-cli login` first.
+# SAM 3 weights are gated on Hugging Face: accept the terms of facebook/sam3 and `hf auth login` first.
 set -euo pipefail
 HERE=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
 TP=${OVCD_THIRD_PARTY:-$HERE/third_party}
@@ -33,9 +33,9 @@ fetch() {  # fetch <url> <destination> <sha256>
   check "$3" "$2"
 }
 
-hf() {  # hf <repo> <revision> [files...]: into the Hugging Face cache (found by from_pretrained)
+hf_get() {  # hf_get <repo> <revision> [files...]: into the Hugging Face cache (found by from_pretrained)
   local repo=$1 rev=$2; shift 2
-  huggingface-cli download "$repo" "$@" --revision "$rev" > /dev/null && echo "ok $repo @ ${rev:0:7}"
+  hf download "$repo" "$@" --revision "$rev" > /dev/null && echo "ok $repo @ ${rev:0:7}"
 }
 
 if [[ $WHAT == all || $WHAT == segment || $WHAT == detect ]]; then
@@ -51,7 +51,7 @@ if [[ $WHAT == all || $WHAT == segment ]]; then
   clone SCLIP https://github.com/wangf3014/SCLIP.git 3608360267b6130c1ef18090d7289f17c771cb90
   clone sam3 https://github.com/facebookresearch/sam3.git 7f473cfd983d5eb43040ff608f66bff0d7bdcb53
   if [[ ! -f $W/sam3/sam3.pt ]]; then
-    huggingface-cli download facebook/sam3 sam3.pt --revision 3c879f39826c281e95690f02c7821c4de09afae7 \
+    hf download facebook/sam3 sam3.pt --revision 3c879f39826c281e95690f02c7821c4de09afae7 \
       --local-dir "$W/sam3" > /dev/null
   fi
   check 9999e2341ceef5e136daa386eecb55cb414446a00ac2b55eb2dfd2f7c3cf8c9e "$W/sam3/sam3.pt"
@@ -67,6 +67,6 @@ if [[ $WHAT == all || $WHAT == detect ]]; then
         2647878d5dfa5098f2f8649825738a9345572bae2d4350a2468587ece47dd318
   fetch https://dl.fbaipublicfiles.com/dino/dino_vitbase16_pretrain/dino_vitbase16_pretrain.pth \
         "$W/dino/dino_vitbase16_pretrain.pth" bf34ad0f424b9029b593e8dc3ed553bf26e88bcba0d32bf3e62a6209cb64c85e
-  hf facebook/dinov2-base f9e44c814b77203eaa57a6bdbbd535f21ede1415 --include "*.json" "*.safetensors" "*.txt"
-  hf openmmlab-community/mm_grounding_dino_large_all 0445d0a0ae5f0fa6be689cf7243d4d0ef4ba7de0
+  hf_get facebook/dinov2-base f9e44c814b77203eaa57a6bdbbd535f21ede1415 --include "*.json" "*.safetensors" "*.txt"
+  hf_get openmmlab-community/mm_grounding_dino_large_all 0445d0a0ae5f0fa6be689cf7243d4d0ef4ba7de0
 fi

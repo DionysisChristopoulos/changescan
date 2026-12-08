@@ -1,4 +1,3 @@
-<!-- DRAFT 2026-12-02. Before the repo goes public: arXiv badge + citation once the paper is on arXiv, news date. -->
 <div align="center">
 <h1>Finding Changes on Earth: Open-Vocabulary Change Localization in Earth Observation</h1>
 
@@ -7,6 +6,7 @@
 <sup>1</sup>National Technical University of Athens &nbsp; <sup>2</sup>VRG, FEE, Czech Technical University in Prague &nbsp; <sup>3</sup>European Space Agency &nbsp; <sup>4</sup>Mercatorum University
 
 [![Project Page](https://img.shields.io/badge/-Project_Page-green.svg?colorA=333&logo=html5)](https://vrg.fel.cvut.cz/changescan/)
+[![Live Demo](https://img.shields.io/badge/-Live_Demo-orange.svg?colorA=333&logo=googleearth&logoColor=white)](https://vrg.fel.cvut.cz/changescan/demo/)
 [![FCEarth](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-FCEarth-blue)](https://huggingface.co/datasets/billpsomas/FCEarth)
 [![FCPrague](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-FCPrague-blue)](https://huggingface.co/datasets/billpsomas/FCPrague)
 
@@ -47,7 +47,7 @@ FCPrague (1,178 tiles of Prague over nine flights from 2004 to 2023, annotated b
 14. [Contact](#contact)
 
 # News
-- **TODO**: Code, FCEarth and FCPrague released.
+- **December 2026**: code, FCEarth and FCPrague released.
 
 # Overview
 
@@ -69,18 +69,22 @@ sequence of images of the same place, the query asks three questions:
 <img width="85%" alt="ChangeScan" src=".github/method.png">
 </p>
 
-For every image (and every cell of a 3×3 grid on it), ChangeScan:
+ChangeScan works in six steps. The figure follows *vegetation → building* on a tile of FCPrague, whose ground-truth
+interval is (2015, 2019), with a construction site in 2017.
 
-1. **Curves.** Measures the cosine of the image with each state of the query, after centering the state embeddings
-   with the mean of a 1,000-term corpus (Eq. 2).
-2. **Change.** Scores a candidate interval by the rise of the new state and the fall of the old one (Eq. 3).
-3. **Presence.** Requires the old state before and the new state after (Eq. 4); the score is the geometric mean of
-   change and presence (Eq. 5).
-4. **Spans for where, steps for when.** A location is ranked by its best span (any two images); intervals are scored at
-   every step with windowed means before and after it, and a transition pairs a fall of the old state with a later rise
-   of the new one (Eq. 6).
-5. **Grid.** Every candidate is also scored on each cell of a 3×3 grid; its final score averages the standardized
-   scores of the full image and of the best cell (Eq. 7), so small changes are not averaged away.
+1. **Curves.** A frozen VLM embeds every image and both states of the query. The cosine with each state embedding,
+   centered with the mean of a 1,000-term corpus, gives one curve per state (Eq. 2).
+2. **Change.** A candidate interval is a pair of images. Its change: how much the old state falls and the new one
+   rises (Eq. 3).
+3. **Presence.** How clearly the old state shows before and the new one after (Eq. 4).
+4. **Scoring.** A weighted geometric mean of change and presence, a logical AND: a candidate scores high only if the
+   scene changes and ends in the queried state (Eq. 5).
+5. **Spans for where, steps for when.** A location is scored by its best span, of all pairs of images; many spans show
+   a change, so one noisy image rarely hides it. For when, each step between consecutive images is scored as a fall
+   and as a rise, on weighted means of a few images around it (Eq. 6); a transition pairs a fall with the same or a
+   later rise.
+6. **Grid.** A change may fill only part of the image. Every candidate is also scored on each cell of a 3×3 grid, and
+   the best cell votes with the full image: the final score averages their standardized scores (Eq. 7).
 
 The Index (image and cell embeddings) is computed once; a query embeds only the text of its two states and is a few
 matrix products: 0.01 s with GeoRSCLIP and 0.2 s with WeMM-Embedding 9B on FCPrague, on one GPU.
@@ -98,6 +102,8 @@ matrix products: 0.01 s with GeoRSCLIP and 0.2 s with WeMM-Embedding 9B on FCPra
 | Imagery | satellite, several sensors and resolutions | aerial orthophotos, 50 cm, 512 × 512 px |
 | Sources | DynamicEarthNet; fMoW and QFabric (via TEOChatlas) | ČÚZK archival orthophotos |
 | Queries | 32 | 42 (25 shared with FCEarth) |
+| Locations with a change | 766 (50%) | 1,036 (88%) |
+| Intervals | 4,768 | 16,142 |
 | Ground truth | tracks: one region per change with a label in every image | tracks with a box and a label in every image |
 
 ## Download
@@ -107,9 +113,9 @@ and [FCPrague](https://huggingface.co/datasets/billpsomas/FCPrague).
 
 ```bash
 # FCPrague: images and annotations
-huggingface-cli download --repo-type dataset billpsomas/FCPrague --local-dir data/fcprague
+hf download billpsomas/FCPrague --repo-type dataset --local-dir data/fcprague
 # FCEarth: images and annotations
-huggingface-cli download --repo-type dataset billpsomas/FCEarth --local-dir data/fcearth
+hf download billpsomas/FCEarth --repo-type dataset --local-dir data/fcearth
 ```
 
 Each dataset folder holds `sequences.jsonl` (one location per line, see [Using Your Own Archive](#using-your-own-archive))
@@ -408,4 +414,11 @@ If you find ChangeScan, FCEarth or FCPrague useful, please consider starring ⭐
 
 # Contact
 
-For questions, please open an [issue](https://github.com/DionysisChristopoulos/changescan/issues) on GitHub.
+- **A bug, an error in the code, or a question others may have too?** Open an
+  [issue](https://github.com/DionysisChristopoulos/changescan/issues) on GitHub.
+- **Questions about the paper or the datasets that you'd rather not ask publicly?** Write to Dionysis Christopoulos at
+  [dxristopoulos@mail.ntua.gr](mailto:dxristopoulos@mail.ntua.gr).
+- **Spotted a wrong label?** If a box or a label in FCEarth or FCPrague looks wrong,
+  [let us know](mailto:dxristopoulos@mail.ntua.gr?subject=FCEarth%20%2F%20FCPrague%20label%20correction): the
+  dataset and one line per correction (`location, year(s), current label, proposed label, note`), or a CSV with the
+  same columns for many. We'll fix it in the next version of the data.

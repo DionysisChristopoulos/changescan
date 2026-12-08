@@ -30,7 +30,7 @@ pip install opencv-python timm "transformers==4.57.1" pycocotools hydra-core iop
 `setup.sh` clones every repository into `baselines/ovcd/third_party/` (`OVCD_THIRD_PARTY`) and the weights into
 `baselines/ovcd/weights/` (`OVCD_WEIGHTS`); Hugging Face models go to the Hugging Face cache. Nothing of the
 third-party code is copied into this repository; each component keeps its own license. SAM 3 weights are gated:
-accept the terms of [facebook/sam3](https://huggingface.co/facebook/sam3) and log in with `huggingface-cli login`
+accept the terms of [facebook/sam3](https://huggingface.co/facebook/sam3) and log in with `hf auth login`
 before running `setup.sh`; SAM 3 also needs the dependencies listed in its repository. We used PyTorch 2.7 and
 torchvision 0.22. mmseg, mmcv and mmdet are not needed (see [Implementation](#implementation)).
 

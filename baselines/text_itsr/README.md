@@ -6,10 +6,14 @@ and project both sides, and a pair is scored by its similarity to the query. We 
 GeoRSCLIP ViT-L/14 and score every ordered pair of every location against the query text; every pair is a candidate,
 and `changescan evaluate --steps` keeps the steps of additions and reductions, as for every baseline of Table 2.
 
-The code is public: [github.com/DionysisChristopoulos/textITSR](https://github.com/DionysisChristopoulos/textITSR),
-branch `updated_code_quacs`. This folder holds only the adapter: a small patch that makes its evaluator write the score
-of every (query, pair), and `to_candidates.py`, which writes its inputs for our archives and converts its scores to our
-candidate format.
+> [!NOTE]
+> The Text-ITSR training and inference pipeline will be made available in this folder soon. Until then, the checkpoint,
+> config and training captions below are released, and the candidate files of this row are in
+> [`candidates.tar.gz`](https://vrg.fel.cvut.cz/changescan/candidates.tar.gz) (see the main README), so
+> `changescan evaluate` reproduces the numbers of Table 2.
+
+This folder holds the adapter: a small patch that makes the Text-ITSR evaluator write the score of every (query, pair),
+and `to_candidates.py`, which writes its inputs for our archives and converts its scores to our candidate format.
 
 ## Checkpoint, training captions and config
 
@@ -30,6 +34,8 @@ training data, one folder per location (`AOI_QF_INSTRUCT_*`, `AOI_FMOW_INSTRUCT_
 in the caption files. LEVIR-CC, SECOND-CC and Dubai-CC are used as released by their authors.
 
 ## Setup
+
+The commands below need the Text-ITSR code, which will be made available here soon (see the note above).
 
 ```bash
 git clone -b updated_code_quacs https://github.com/DionysisChristopoulos/textITSR.git
