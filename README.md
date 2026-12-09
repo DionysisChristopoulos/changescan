@@ -5,6 +5,7 @@
 
 <sup>1</sup>National Technical University of Athens &nbsp; <sup>2</sup>VRG, FEE, Czech Technical University in Prague &nbsp; <sup>3</sup>European Space Agency &nbsp; <sup>4</sup>Mercatorum University
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.13564-b31b1b.svg)](https://arxiv.org/abs/2612.13564)
 [![Project Page](https://img.shields.io/badge/-Project_Page-green.svg?colorA=333&logo=html5)](https://vrg.fel.cvut.cz/changescan/)
 [![Live Demo](https://img.shields.io/badge/-Live_Demo-orange.svg?colorA=333&logo=googleearth&logoColor=white)](https://vrg.fel.cvut.cz/changescan/demo/)
 [![FCEarth](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-FCEarth-blue)](https://huggingface.co/datasets/billpsomas/FCEarth)
@@ -47,6 +48,7 @@ FCPrague (1,178 tiles of Prague over nine flights from 2004 to 2023, annotated b
 14. [Contact](#contact)
 
 # News
+- **December 2026**: Paper on [arXiv](https://arxiv.org/abs/2612.13564).
 - **December 2026**: code, FCEarth and FCPrague released.
 
 # Overview
@@ -366,11 +368,11 @@ changescan/
 If you find ChangeScan, FCEarth or FCPrague useful, please consider starring ⭐ the repository and citing 📚 our paper:
 
 ```bibtex
-@misc{christopoulos2026finding,
+@article{christopoulos2026finding,
     title={Finding Changes on Earth: Open-Vocabulary Change Localization in Earth Observation},
     author={Christopoulos, Dionysis and Psomas, Bill and Spanos, Sotirios and Marsocci, Valerio and Ntouskos, Valsamis and Tolias, Giorgos and Karantzalos, Konstantinos},
-    year={2026},
-    howpublished={\url{https://vrg.fel.cvut.cz/changescan}}
+    journal={arXiv preprint arXiv:2612.13564},
+    year={2026}
 }
 ```
 
