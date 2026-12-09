@@ -243,9 +243,10 @@ changescan evaluate --archive data/fcprague --dataset fcprague --where runs/cusu
 changescan evaluate --archive data/fcprague --dataset fcprague --where runs/top1_states.csv.gz --steps
 ```
 
-**Segmentation, change detection, MLLMs and Text-ITSR** are wrappers around the official code and models, in
-[`baselines/`](baselines): see [`baselines/ovcd`](baselines/ovcd), [`baselines/mllm`](baselines/mllm) and
-[`baselines/text_itsr`](baselines/text_itsr).
+**Segmentation, change detection and MLLMs** are wrappers around the official code and models, in
+[`baselines/`](baselines): see [`baselines/ovcd`](baselines/ovcd) and [`baselines/mllm`](baselines/mllm).
+**Text-ITSR** is re-implemented in [`baselines/text_itsr`](baselines/text_itsr) (training and inference), with the
+trained checkpoint of the paper.
 </details>
 
 <details>
@@ -358,7 +359,7 @@ changescan/
 │   ├── baselines/         # change points and classify-compare on the Index
 │   ├── cli.py             # changescan index | run | evaluate | query | baseline | random
 │   └── assets/            # queries, label groups, the 1,000-term corpus
-├── baselines/             # wrappers: segmentation and change detection (ovcd), MLLMs, Text-ITSR
+├── baselines/             # Table 2 baselines: segmentation and change detection (ovcd), MLLMs, Text-ITSR
 ├── data/wordings.csv      # reworded states of the wording study (supplementary)
 └── third_party/           # Qwen3-VL-Embedding (Apache 2.0)
 ```
