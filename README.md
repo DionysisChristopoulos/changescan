@@ -49,7 +49,7 @@ FCPrague (1,178 tiles of Prague over nine flights from 2004 to 2023, annotated b
 
 # News
 - **December 2026**: Paper on [arXiv](https://arxiv.org/abs/2612.13564).
-- **December 2026**: code, FCEarth and FCPrague released.
+- **December 2026**: Code, FCEarth and FCPrague released.
 
 # Overview
 
